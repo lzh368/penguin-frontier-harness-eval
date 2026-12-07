@@ -6,7 +6,7 @@ PenguinHarness 0.2.18 scored **170/248 (68.55%)** across four rounds of 62 tasks
 | --- | --- |
 | [Benchmark data](datasets/frontierharness-eval/v1.1.0/) | The 62-task Git source, checksums, and Harbor data preparation command |
 | [Experiment report](results/candidates/penguinharness-v1.1-ds1017/REPORT.md) | Four-round scores and task-level results |
-| [Run instructions](results/candidates/penguinharness-v1.1-ds1017/RUNNING-PENGUINHARNESS.md) | Pinned run configuration and adapter dependencies |
+| [Replay guide](results/replay/penguinharness-v1.1-ds1017/) | Prepare the pinned runtime and replay an archived Harbor trial |
 | [Trace release](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence) | The public evidence archive for 248 trials |
 
 ## Upstream FrontierHarness documentation
