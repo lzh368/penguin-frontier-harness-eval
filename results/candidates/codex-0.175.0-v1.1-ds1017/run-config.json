@@ -1,0 +1,43 @@
+{
+  "id": "codex-0-175-0-deepseek-flash-1017",
+  "harness": "OpenAI Codex CLI (@openai/codex)",
+  "harness_version": "0.175.0",
+  "ripgrep_version": "16.0.0",
+  "bundle_sha256": "e1e7d78bf4f4ec11a226f0ae94c8483374c0c2918e174d57cbe817da12a3c446",
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "model_id": "penguin-go/deepseek-flash",
+  "model_provider": "penguin-go",
+  "wire_api": "responses",
+  "reasoning_effort": "max",
+  "thinking_level": "max",
+  "max_turns": -1,
+  "runner": {
+    "name": "Harbor",
+    "version": "0.26.0",
+    "python_version": "3.13.9",
+    "isolation": "local Docker Engine on Ubuntu 22.04.5 LTS (Linux 6.8.0-90-generic x86_64)",
+    "agent_invocation": "codex exec --json --dangerously-bypass-approvals-and-sandbox --skip-git-repo-check -c model_reasoning_effort=\"max\" -m deepseek-flash -C <cwd> -- <instruction>"
+  },
+  "dataset": {
+    "name": "frontier-harness-eval/frontier-harness-eval",
+    "version": "v1.1.0",
+    "pinned_sha256": "9236400fc1a6619eb72a663445c580417be9bbbab32f816c7dff76d0a96ab24a"
+  },
+  "attempts_per_task": 4,
+  "scored_trials": 248,
+  "round_concurrency_caps": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "evidence_archive": {
+    "release_url": "https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/codex-0.175.0-v1.1-ds1017-evidence",
+    "archive_name": "fhe-codex-0.175.0-v1.1-ds1017-evidence.tar.gz",
+    "archive_size_bytes": 236466277,
+    "archive_sha256": "e398db3942f523e587553ede335894200a9f0d0a415f95b9d080c726a268f80e",
+    "manifest_sha256": "638e9463bfbc630390b165eb112cac6fa1b136d39cd7b07e0d22ebc0381e415d",
+    "total_files": 4356,
+    "total_trials": 248
+  }
+}
