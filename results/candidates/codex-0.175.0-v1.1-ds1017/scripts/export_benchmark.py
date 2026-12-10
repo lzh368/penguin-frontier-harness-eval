@@ -15,7 +15,7 @@ from pathlib import Path
 import shutil
 import yaml
 
-ROOT = Path("/srv/data/home/liuzh/12.8")
+ROOT = Path(os.environ.get("FHE_ROOT", "/srv/data/home/liuzh/12.8"))
 ROUND_BATCHES = [
     (1, "01_run1_full62"),
     (2, "02_run2_full62"),

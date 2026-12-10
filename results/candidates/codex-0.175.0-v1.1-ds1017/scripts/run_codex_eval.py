@@ -19,7 +19,7 @@ import sys
 import threading
 import time
 
-ROOT = Path("/srv/data/home/liuzh/12.8")
+ROOT = Path(os.environ.get("FHE_ROOT", "/srv/data/home/liuzh/12.8"))
 TMP_DIR = ROOT / "tmp"
 TMP_DIR.mkdir(mode=0o700, parents=True, exist_ok=True)
 os.umask(0o077)

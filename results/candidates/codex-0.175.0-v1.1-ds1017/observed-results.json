@@ -295,7 +295,7 @@
         "pass_rate_pct": 69.3548,
         "tb21_rate_pct": 84.4444,
         "tb40_rate_pct": 29.4118,
-        "cost_usd": 7.663384,
+        "cost_usd": 4.023318,
         "input_tokens": 298114672,
         "cached_input_tokens": 295248767,
         "output_tokens": 4512741
@@ -309,7 +309,7 @@
         "pass_rate_pct": 69.3548,
         "tb21_rate_pct": 84.4444,
         "tb40_rate_pct": 29.4118,
-        "cost_usd": 8.505865,
+        "cost_usd": 4.465597,
         "input_tokens": 347589214,
         "cached_input_tokens": 344657023,
         "output_tokens": 4986299
@@ -323,7 +323,7 @@
         "pass_rate_pct": 67.7419,
         "tb21_rate_pct": 82.2222,
         "tb40_rate_pct": 29.4118,
-        "cost_usd": 8.148072,
+        "cost_usd": 4.277693,
         "input_tokens": 322616377,
         "cached_input_tokens": 319894143,
         "output_tokens": 4849529
@@ -337,7 +337,7 @@
         "pass_rate_pct": 67.7419,
         "tb21_rate_pct": 80.0,
         "tb40_rate_pct": 35.2941,
-        "cost_usd": 7.724262,
+        "cost_usd": 4.055221,
         "input_tokens": 294585231,
         "cached_input_tokens": 292061183,
         "output_tokens": 4667412
@@ -466,22 +466,22 @@
       },
       "cost_usd": {
         "n": 4,
-        "mean": 8.010396,
-        "sample_variance": 0.155578,
-        "population_variance": 0.116684,
-        "sample_std": 0.394434,
-        "population_std": 0.34159,
-        "standard_error": 0.197217,
-        "ci95_normal_half_width": 0.386538,
-        "ci95_t_half_width": 0.627623,
-        "min": 7.663384,
-        "max": 8.505865,
-        "sum": 32.041583,
+        "mean": 4.205457,
+        "sample_variance": 0.042879,
+        "population_variance": 0.032159,
+        "sample_std": 0.207072,
+        "population_std": 0.17933,
+        "standard_error": 0.103536,
+        "ci95_normal_half_width": 0.202927,
+        "ci95_t_half_width": 0.329498,
+        "min": 4.023318,
+        "max": 4.465597,
+        "sum": 16.821829,
         "values": [
-          7.663384,
-          8.505865,
-          8.148072,
-          7.724262
+          4.023318,
+          4.465597,
+          4.277693,
+          4.055221
         ]
       }
     },

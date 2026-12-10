@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import subprocess
 
-ROOT = Path("/srv/data/home/liuzh/12.8")
+ROOT = Path(os.environ.get("FHE_ROOT", "/srv/data/home/liuzh/12.8"))
 
 
 def main():
