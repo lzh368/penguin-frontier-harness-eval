@@ -9,6 +9,7 @@ Use Linux x86-64, Docker Compose v2, Python 3.13, and Harbor `0.26.0`. Fetch the
 ```bash
 git clone https://github.com/lzh368/penguin-frontier-harness-eval.git frontier-source
 SOURCE="$PWD/frontier-source"
+git -C "$SOURCE" checkout --detach c65c2ae61165ed2db6b5c163b16d9eac058b1fd6
 (
   cd "$SOURCE"
   python3 datasets/frontierharness-eval/v1.1.0/materialize.py --output .frontier-data/frontier-harness-eval

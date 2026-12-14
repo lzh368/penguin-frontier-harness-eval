@@ -34,9 +34,9 @@
   "evidence_archive": {
     "release_url": "https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/codex-0.175.0-v1.1-ds1017-evidence",
     "archive_name": "fhe-codex-0.175.0-v1.1-ds1017-evidence.tar.gz",
-    "archive_size_bytes": 236466277,
-    "archive_sha256": "e398db3942f523e587553ede335894200a9f0d0a415f95b9d080c726a268f80e",
-    "manifest_sha256": "638e9463bfbc630390b165eb112cac6fa1b136d39cd7b07e0d22ebc0381e415d",
+    "archive_size_bytes": 236638635,
+    "archive_sha256": "a820b8dcb7641d2fb7496529b49f67fd0c8ec4258ada15db19e25c9a261cc03b",
+    "manifest_sha256": "d950843421b30ad156d136b120ec99c2d05b5889e67fc1b3bceabe5b3b6be815",
     "total_files": 4356,
     "total_trials": 248
   }

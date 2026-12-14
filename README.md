@@ -1,13 +1,13 @@
-# PenguinHarness on FrontierHarness Eval v1.1
+# FrontierHarness Eval v1.1 runs
 
-PenguinHarness 0.2.18 scored **170/248 (68.55%)** across four rounds of 62 tasks. The experiment ran through Harbor CLI and Docker with DeepSeek-V4.1-Flash-1017 via Penguin Go at max effort.
+Both evaluations cover 62 tasks across four rounds with DeepSeek-V4.1-Flash-1017 via Penguin Go at max effort. Each public evidence archive contains 248 scored trials and includes a manifest and SHA-256 checksums.
 
-| Folder or artifact | Contents |
-| --- | --- |
-| [Benchmark data](datasets/frontierharness-eval/v1.1.0/) | The 62-task Git source, checksums, and Harbor data preparation command |
-| [Experiment report](results/candidates/penguinharness-v1.1-ds1017/REPORT.md) | Four-round scores and task-level results |
-| [Replay guide](results/replay/penguinharness-v1.1-ds1017/) | Prepare the pinned runtime and replay an archived Harbor trial |
-| [Trace release](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence) | The public evidence archive for 248 trials |
+| Evaluation | Mean pass rate | Report | Replay | Public evidence |
+| --- | ---: | --- | --- | --- |
+| PenguinHarness 0.2.18 | 68.55% (170/248) | [Report](results/candidates/penguinharness-v1.1-ds1017/REPORT.md) · [Benchmark PR #57](https://github.com/Prism-Shadow/penguin-harness-benchmark/pull/57) | [Replay guide](results/replay/penguinharness-v1.1-ds1017/) | [PenguinHarness Trace](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/penguinharness-v1.1-ds1017-evidence) |
+| Codex CLI 0.175.0 | 62.90% (156/248) | [Report](results/candidates/codex-0.175.0-v1.1-ds1017/REPORT.md) · [Benchmark PR #70](https://github.com/Prism-Shadow/penguin-harness-benchmark/pull/70) | [Replay guide](results/replay/codex-0.175.0-v1.1-ds1017/) | [Codex Trace](https://github.com/lzh368/penguin-frontier-harness-eval/releases/tag/codex-0.175.0-v1.1-ds1017-evidence) |
+
+The [locked benchmark data](datasets/frontierharness-eval/v1.1.0/) documents the 62-task source, its checksum, and the Harbor data preparation command.
 
 ## Upstream FrontierHarness documentation
 
